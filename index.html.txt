@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Darshit Verma | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2 class="logo">Darshit Verma</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Hello, I'm Darshit 👋</h1>
+        <p>Aspiring Web Developer & Tech Enthusiast</p>
+        <button onclick="showMessage()">Click Me</button>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate web development enthusiast who enjoys building clean and user-friendly websites.
+            I love learning new technologies and continuously improving my skills.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills & Interests</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Frontend Development</li>
+            <li>Problem Solving</li>
+        </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: darshit@example.com</p>
+        <p>GitHub: github.com/darshit</p>
+        <p>LinkedIn: linkedin.com/in/darshit</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Darshit Verma. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
